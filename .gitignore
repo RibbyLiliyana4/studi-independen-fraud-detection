@@ -1,0 +1,13 @@
+.venv/
+__pycache__/
+*.py[cod]
+*.log
+.env
+.pytest_cache/
+
+# Dataset CSV besar (>100 MB)
+Dataset/**/*.csv
+
+# File intermediate training (bisa digenerate ulang dari src/02 & src/03)
+models/processed_data.joblib
+models/test_scores.joblib

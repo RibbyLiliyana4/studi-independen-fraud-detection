@@ -1,0 +1,519 @@
+{
+  "dataset_stats": {
+    "paysim_raw_rows": 6362620,
+    "paysim_raw_fraud_count": 8213,
+    "paysim_raw_fraud_pct": 0.129082,
+    "paysim_filtered_rows": 2770409,
+    "paysim_filtered_fraud_count": 8213,
+    "paysim_filtered_fraud_pct": 0.296454,
+    "paysim_type_distribution": {
+      "CASH_IN": {
+        "count": 1399284,
+        "fraud_count": 0,
+        "pct_of_total": 21.9923,
+        "fraud_rate_pct": 0.0
+      },
+      "CASH_OUT": {
+        "count": 2237500,
+        "fraud_count": 4116,
+        "pct_of_total": 35.1663,
+        "fraud_rate_pct": 0.184
+      },
+      "DEBIT": {
+        "count": 41432,
+        "fraud_count": 0,
+        "pct_of_total": 0.6512,
+        "fraud_rate_pct": 0.0
+      },
+      "PAYMENT": {
+        "count": 2151495,
+        "fraud_count": 0,
+        "pct_of_total": 33.8146,
+        "fraud_rate_pct": 0.0
+      },
+      "TRANSFER": {
+        "count": 532909,
+        "fraud_count": 4097,
+        "pct_of_total": 8.3756,
+        "fraud_rate_pct": 0.7688
+      }
+    },
+    "ulb_rows": 284807,
+    "ulb_fraud_count": 492
+  },
+  "benford_law": {
+    "digits": [
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9
+    ],
+    "theoretical_probs": [
+      0.30103,
+      0.176091,
+      0.124939,
+      0.09691,
+      0.079181,
+      0.066947,
+      0.057992,
+      0.051153,
+      0.045757
+    ],
+    "non_fraud_probs": [
+      0.331033,
+      0.214791,
+      0.132575,
+      0.08392,
+      0.060358,
+      0.049556,
+      0.045037,
+      0.042193,
+      0.040538
+    ],
+    "fraud_probs": [
+      0.314749,
+      0.174698,
+      0.120288,
+      0.096499,
+      0.07149,
+      0.062462,
+      0.060388,
+      0.05136,
+      0.048066
+    ],
+    "non_fraud_chi2": 76663.83930101185,
+    "non_fraud_pvalue": 0.0,
+    "non_fraud_mad": 0.016964,
+    "fraud_chi2": 17.009681492452916,
+    "fraud_pvalue": 0.030008424841896742,
+    "fraud_mad": 0.00414
+  },
+  "privacy_uupdp_evidence": [
+    {
+      "step": 1,
+      "type": "TRANSFER",
+      "amount": 181.0,
+      "orig_id": "C1305486145",
+      "orig_raw_name": "Reza Ramadhan",
+      "orig_masked_name": "R*** R*******",
+      "orig_raw_account": "917202748503",
+      "orig_masked_account": "********8503",
+      "orig_pseudonym_sha256": "0d10168ec4b4dcd1",
+      "dest_id": "C553264065",
+      "dest_masked_name": "E** P******",
+      "dest_masked_account": "********4807",
+      "dest_pseudonym_sha256": "ca53a132c20668b3"
+    },
+    {
+      "step": 1,
+      "type": "CASH_OUT",
+      "amount": 181.0,
+      "orig_id": "C840083671",
+      "orig_raw_name": "Tari Rahayu",
+      "orig_masked_name": "T*** R*****",
+      "orig_raw_account": "999099303671",
+      "orig_masked_account": "********3671",
+      "orig_pseudonym_sha256": "0e1dde1beb7fa249",
+      "dest_id": "C38997010",
+      "dest_masked_name": "F**** K********",
+      "dest_masked_account": "********6715",
+      "dest_pseudonym_sha256": "6d089b757bdec2f0"
+    },
+    {
+      "step": 1,
+      "type": "TRANSFER",
+      "amount": 2806.0,
+      "orig_id": "C1420196421",
+      "orig_raw_name": "Wahyu Rahayu",
+      "orig_masked_name": "W**** R*****",
+      "orig_raw_account": "932785313697",
+      "orig_masked_account": "********3697",
+      "orig_pseudonym_sha256": "e605c9a890703f04",
+      "dest_id": "C972765878",
+      "dest_masked_name": "I**** G******",
+      "dest_masked_account": "********3119",
+      "dest_pseudonym_sha256": "d22f65a7d77da541"
+    },
+    {
+      "step": 1,
+      "type": "CASH_OUT",
+      "amount": 229133.9375,
+      "orig_id": "C905080434",
+      "orig_raw_name": "Siti Maharani",
+      "orig_masked_name": "S*** M*******",
+      "orig_raw_account": "251257883528",
+      "orig_masked_account": "********3528",
+      "orig_pseudonym_sha256": "9df37a0f0bf476c4",
+      "dest_id": "C476402209",
+      "dest_masked_name": "S*** S***",
+      "dest_masked_account": "********3780",
+      "dest_pseudonym_sha256": "094260754b7e8644"
+    },
+    {
+      "step": 1,
+      "type": "TRANSFER",
+      "amount": 215310.296875,
+      "orig_id": "C1670993182",
+      "orig_raw_name": "Fitri Kartika",
+      "orig_masked_name": "F**** K******",
+      "orig_raw_account": "353518737613",
+      "orig_masked_account": "********7613",
+      "orig_pseudonym_sha256": "bc61831a1b423b22",
+      "dest_id": "C1100439041",
+      "dest_masked_name": "S** O********",
+      "dest_masked_account": "********4079",
+      "dest_pseudonym_sha256": "50a47200ed4d3b60"
+    }
+  ],
+  "temporal_split": {
+    "split_step": 354,
+    "min_step_train": 1,
+    "max_step_train": 354,
+    "min_step_test": 355,
+    "max_step_test": 743,
+    "train_rows": 2217905,
+    "train_fraud_count": 3955,
+    "train_fraud_pct": 0.178321,
+    "test_rows": 552504,
+    "test_fraud_count": 4258,
+    "test_fraud_pct": 0.770673,
+    "raw_features": [
+      "step",
+      "type_encoded",
+      "amount",
+      "oldbalanceOrg",
+      "newbalanceOrig",
+      "oldbalanceDest",
+      "newbalanceDest"
+    ],
+    "engineered_features": [
+      "step",
+      "type_encoded",
+      "amount",
+      "oldbalanceOrg",
+      "newbalanceOrig",
+      "oldbalanceDest",
+      "newbalanceDest",
+      "errorBalanceOrig",
+      "errorBalanceDest",
+      "drain_ratio_orig",
+      "is_orig_drained",
+      "dest_velocity_count_24h",
+      "dest_velocity_amount_24h",
+      "first_digit",
+      "benford_deviation"
+    ]
+  },
+  "experiments_paysim": {
+    "exp_a_rule_based": {
+      "pr_auc": 0.031131,
+      "recall": 0.586191,
+      "precision": 0.047666,
+      "f1_score": 0.088164,
+      "fpr": 0.090959,
+      "accuracy": 0.906553,
+      "tp": 2496,
+      "fp": 49868,
+      "tn": 498378,
+      "fn": 1762,
+      "threshold_nominal_p99": 2573523.51
+    },
+    "exp_b1_xgb_raw_smote": {
+      "pr_auc": 0.969301,
+      "recall": 0.736261,
+      "precision": 0.99682,
+      "f1_score": 0.846954,
+      "fpr": 1.8e-05,
+      "accuracy": 0.997949,
+      "tp": 3135,
+      "fp": 10,
+      "tn": 548236,
+      "fn": 1123,
+      "cv_mean_pr_auc": 0.855154,
+      "cv_mean_f1": 0.813736
+    },
+    "exp_b2_xgb_raw_spw": {
+      "pr_auc": 0.956782,
+      "recall": 0.940113,
+      "precision": 0.75075,
+      "f1_score": 0.834828,
+      "fpr": 0.002424,
+      "accuracy": 0.997133,
+      "tp": 4003,
+      "fp": 1329,
+      "tn": 546917,
+      "fn": 255,
+      "cv_mean_pr_auc": 0.843914,
+      "cv_mean_f1": 0.615826,
+      "scale_pos_weight": 559.79
+    },
+    "best_b_strategy": "smote",
+    "exp_c_xgb_engineered": {
+      "pr_auc": 0.999994,
+      "recall": 0.99953,
+      "precision": 1.0,
+      "f1_score": 0.999765,
+      "fpr": 0.0,
+      "accuracy": 0.999996,
+      "tp": 4256,
+      "fp": 0,
+      "tn": 548246,
+      "fn": 2,
+      "imbalance_strategy": "smote"
+    },
+    "exp_d_autoencoder": {
+      "pr_auc": 0.431145,
+      "recall": 0.670033,
+      "precision": 0.12899,
+      "f1_score": 0.216333,
+      "fpr": 0.035139,
+      "accuracy": 0.962589,
+      "tp": 2853,
+      "fp": 19265,
+      "tn": 528981,
+      "fn": 1405,
+      "anomaly_threshold_p99": 0.840669,
+      "backend": "sklearn_mlp_fallback"
+    }
+  },
+  "external_validation_ulb": {
+    "train_rows": 227845,
+    "test_rows": 56962,
+    "test_fraud_count": 98,
+    "xgb_scale_pos_weight": {
+      "pr_auc": 0.87875,
+      "recall": 0.836735,
+      "precision": 0.88172,
+      "f1_score": 0.858639,
+      "fpr": 0.000193,
+      "accuracy": 0.999526,
+      "tp": 82,
+      "fp": 11,
+      "tn": 56853,
+      "fn": 16
+    },
+    "autoencoder": {
+      "pr_auc": 0.349418,
+      "recall": 0.846939,
+      "precision": 0.12064,
+      "f1_score": 0.211196,
+      "fpr": 0.010639,
+      "accuracy": 0.989116,
+      "tp": 83,
+      "fp": 605,
+      "tn": 56259,
+      "fn": 15,
+      "anomaly_threshold_p99": 2.407071,
+      "backend": "sklearn_mlp_fallback"
+    }
+  },
+  "cost_analysis": {
+    "currency_assumption": "1 unit nominal PaySim = Rp 1 (IDR)",
+    "baseline_assumption": {
+      "lgd": 0.8,
+      "c_fp_rp": 50000
+    },
+    "optimal_threshold_baseline": {
+      "gross_fraud_exposure_rp": 5362075815.72,
+      "fraud_prevented_rp": 5361473480.27,
+      "fraud_missed_loss_rp": 602335.45,
+      "fp_count": 0,
+      "fp_operational_cost_rp": 0.0,
+      "net_loss_saved_rp": 5361473480.27,
+      "threshold": 0.05
+    },
+    "default_05_threshold_baseline": {
+      "gross_fraud_exposure_rp": 5362075815.72,
+      "fraud_prevented_rp": 5361473480.27,
+      "fraud_missed_loss_rp": 602335.45,
+      "fp_count": 0,
+      "fp_operational_cost_rp": 0.0,
+      "net_loss_saved_rp": 5361473480.27
+    },
+    "rule_based_exp_a_baseline": {
+      "gross_fraud_exposure_rp": 5362075815.72,
+      "fraud_prevented_rp": 4584167489.04,
+      "fraud_missed_loss_rp": 777908326.69,
+      "fp_count": 49868,
+      "fp_operational_cost_rp": 2493400000.0,
+      "net_loss_saved_rp": 2090767489.04
+    },
+    "sensitivity_scenarios": [
+      {
+        "lgd": 0.6,
+        "c_fp_rp": 25000,
+        "optimal_threshold": 0.05,
+        "exp_c_net_loss_saved_rp": 4021105110.21,
+        "exp_c_fp_count": 0,
+        "exp_a_rule_based_net_loss_saved_rp": 2191425616.78,
+        "incremental_gain_vs_rule_based_rp": 1829679493.43
+      },
+      {
+        "lgd": 0.6,
+        "c_fp_rp": 50000,
+        "optimal_threshold": 0.05,
+        "exp_c_net_loss_saved_rp": 4021105110.21,
+        "exp_c_fp_count": 0,
+        "exp_a_rule_based_net_loss_saved_rp": 944725616.78,
+        "incremental_gain_vs_rule_based_rp": 3076379493.43
+      },
+      {
+        "lgd": 0.6,
+        "c_fp_rp": 150000,
+        "optimal_threshold": 0.05,
+        "exp_c_net_loss_saved_rp": 4021105110.21,
+        "exp_c_fp_count": 0,
+        "exp_a_rule_based_net_loss_saved_rp": -4042074383.22,
+        "incremental_gain_vs_rule_based_rp": 8063179493.43
+      },
+      {
+        "lgd": 0.8,
+        "c_fp_rp": 25000,
+        "optimal_threshold": 0.05,
+        "exp_c_net_loss_saved_rp": 5361473480.27,
+        "exp_c_fp_count": 0,
+        "exp_a_rule_based_net_loss_saved_rp": 3337467489.04,
+        "incremental_gain_vs_rule_based_rp": 2024005991.23
+      },
+      {
+        "lgd": 0.8,
+        "c_fp_rp": 50000,
+        "optimal_threshold": 0.05,
+        "exp_c_net_loss_saved_rp": 5361473480.27,
+        "exp_c_fp_count": 0,
+        "exp_a_rule_based_net_loss_saved_rp": 2090767489.04,
+        "incremental_gain_vs_rule_based_rp": 3270705991.23
+      },
+      {
+        "lgd": 0.8,
+        "c_fp_rp": 150000,
+        "optimal_threshold": 0.05,
+        "exp_c_net_loss_saved_rp": 5361473480.27,
+        "exp_c_fp_count": 0,
+        "exp_a_rule_based_net_loss_saved_rp": -2896032510.96,
+        "incremental_gain_vs_rule_based_rp": 8257505991.23
+      },
+      {
+        "lgd": 1.0,
+        "c_fp_rp": 25000,
+        "optimal_threshold": 0.05,
+        "exp_c_net_loss_saved_rp": 6701841850.34,
+        "exp_c_fp_count": 0,
+        "exp_a_rule_based_net_loss_saved_rp": 4483509361.3,
+        "incremental_gain_vs_rule_based_rp": 2218332489.04
+      },
+      {
+        "lgd": 1.0,
+        "c_fp_rp": 50000,
+        "optimal_threshold": 0.05,
+        "exp_c_net_loss_saved_rp": 6701841850.34,
+        "exp_c_fp_count": 0,
+        "exp_a_rule_based_net_loss_saved_rp": 3236809361.3,
+        "incremental_gain_vs_rule_based_rp": 3465032489.04
+      },
+      {
+        "lgd": 1.0,
+        "c_fp_rp": 150000,
+        "optimal_threshold": 0.05,
+        "exp_c_net_loss_saved_rp": 6701841850.34,
+        "exp_c_fp_count": 0,
+        "exp_a_rule_based_net_loss_saved_rp": -1749990638.7,
+        "incremental_gain_vs_rule_based_rp": 8451832489.04
+      }
+    ]
+  },
+  "shap_analysis": {
+    "sample_size": 2000,
+    "fraud_samples": 500,
+    "normal_samples": 1500,
+    "top_5_features": [
+      {
+        "feature": "errorBalanceOrig",
+        "mean_abs_shap": 7.817462
+      },
+      {
+        "feature": "is_orig_drained",
+        "mean_abs_shap": 1.836874
+      },
+      {
+        "feature": "step",
+        "mean_abs_shap": 1.701207
+      },
+      {
+        "feature": "dest_velocity_amount_24h",
+        "mean_abs_shap": 1.29389
+      },
+      {
+        "feature": "drain_ratio_orig",
+        "mean_abs_shap": 1.104787
+      }
+    ],
+    "all_features_importance": [
+      {
+        "feature": "errorBalanceOrig",
+        "mean_abs_shap": 7.817462
+      },
+      {
+        "feature": "is_orig_drained",
+        "mean_abs_shap": 1.836874
+      },
+      {
+        "feature": "step",
+        "mean_abs_shap": 1.701207
+      },
+      {
+        "feature": "dest_velocity_amount_24h",
+        "mean_abs_shap": 1.29389
+      },
+      {
+        "feature": "drain_ratio_orig",
+        "mean_abs_shap": 1.104787
+      },
+      {
+        "feature": "oldbalanceDest",
+        "mean_abs_shap": 0.991555
+      },
+      {
+        "feature": "first_digit",
+        "mean_abs_shap": 0.633462
+      },
+      {
+        "feature": "dest_velocity_count_24h",
+        "mean_abs_shap": 0.609435
+      },
+      {
+        "feature": "oldbalanceOrg",
+        "mean_abs_shap": 0.584856
+      },
+      {
+        "feature": "benford_deviation",
+        "mean_abs_shap": 0.520921
+      },
+      {
+        "feature": "errorBalanceDest",
+        "mean_abs_shap": 0.441971
+      },
+      {
+        "feature": "amount",
+        "mean_abs_shap": 0.380087
+      },
+      {
+        "feature": "newbalanceDest",
+        "mean_abs_shap": 0.328924
+      },
+      {
+        "feature": "type_encoded",
+        "mean_abs_shap": 0.147357
+      },
+      {
+        "feature": "newbalanceOrig",
+        "mean_abs_shap": 0.044289
+      }
+    ]
+  }
+}

@@ -1,0 +1,36 @@
+{
+  "currency": "IDR (1 unit nominal PaySim = Rp 1)",
+  "baseline_lgd": 0.8,
+  "baseline_c_fp_rp": 50000,
+  "optimal_threshold": 0.05,
+  "default_threshold": 0.5,
+  "engineered_features": [
+    "step",
+    "type_encoded",
+    "amount",
+    "oldbalanceOrg",
+    "newbalanceOrig",
+    "oldbalanceDest",
+    "newbalanceDest",
+    "errorBalanceOrig",
+    "errorBalanceDest",
+    "drain_ratio_orig",
+    "is_orig_drained",
+    "dest_velocity_count_24h",
+    "dest_velocity_amount_24h",
+    "first_digit",
+    "benford_deviation"
+  ],
+  "benford_dev_lookup": [
+    0.0,
+    0.029115790501236916,
+    0.038667552173137665,
+    0.008269133046269417,
+    0.012498709373176098,
+    0.018571265041828156,
+    0.017338646575808525,
+    0.013116204179823399,
+    0.009092503227293491,
+    0.005435150116682053
+  ]
+}
